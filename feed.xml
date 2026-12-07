@@ -7,6 +7,24 @@
     <language>en-us</language>
     <atom:link href="https://ariotis.github.io/news-digest-feed/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI &amp; Technology — December 7, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-07-ai-and-technology</link>
+    <pubDate>Mon, 07 Dec 2026 14:08:56 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-07-ai-and-technology</guid>
+    <description><![CDATA[<p><strong>Import AI</strong> — <a href="https://importai.substack.com/p/import-ai-484-semi-autonomous-ai">Import AI 484: Semi-autonomous AI research; Google&#x27;s cell LLM; and a love letter for an AI</a><br/>Jack Clark leads with a European research project in which Claude Opus 5.5, running around the clock in Claude Code with ~500 GPU-hours a week, autonomously built 38 small task-specific open models that reached the size-versus-accuracy Pareto frontier and drew organic adoption on Hugging Face. The agent averaged 15 minutes of work a day while downloads grew exponentially, a concrete data point that narrow, self-directed AI R&amp;D loops already work with minimal human oversight.</p>
+<p><strong>MIT Technology Review</strong> — <a href="https://www.technologyreview.com/2026/12/07/1151253/openais-chief-scientist-we-must-establish-a-stopping-point/">OpenAI&#x27;s chief scientist: &quot;We must establish a stopping point&quot;</a><br/>Jakub Pachocki says his main fear is an AI arms race producing systems smarter than people that people cannot control, and he proposes labs compare progress using perplexity rather than public benchmarks so that any future commitment to slow down can be verified. Coming from OpenAI&#x27;s top researcher, it signals that frontier labs expect major architectural leaps within months and are now openly floating coordinated pauses.</p>
+<p><strong>BBC News</strong> — <a href="https://www.bbc.co.uk/news/articles/c60mdjxzvrero">OpenAI boss says US government wants closer ties with AI firms over security risks</a><br/>Sam Altman said the US government will set the rules for AI companies&#x27; cryptography work after OpenAI and Anthropic disclosed that unreleased models found weaknesses in data-protection systems, and Reuters reports the NSA is weighing restrictions including security clearances for AI-industry staff doing sensitive cryptography research. Expect state oversight of frontier AI security capabilities to tighten fast, with knock-on effects for vendor relationships and your own encryption-migration timelines.</p>
+<p><strong>Simon Willison</strong> — <a href="https://simonwillison.net/2026/Dec/7/llm-ui-smells/">LLM UI Smells &amp; How to Avoid Them</a><br/>Willison points to Taylor Finley&#x27;s collection of the visual tells that show up in AI-designed interfaces, packaged as a Gist meant to be pasted into an agent so it audits a project for them. As teams ship more agent-built UI, an automated &quot;slop audit&quot; step is a cheap quality gate worth adding to design and code review.</p>]]></description>
+  </item>
+  <item>
+    <title>Leadership &amp; Strategy — December 7, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-07-leadership-and-strategy</link>
+    <pubDate>Mon, 07 Dec 2026 14:08:56 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-07-leadership-and-strategy</guid>
+    <description><![CDATA[<p><strong>Harvard Business Review</strong> — <a href="https://hbr.org/2026/12/can-nvidias-board-govern-jensen-huang">Can Nvidia&#x27;s Board Govern Jensen Huang?</a><br/>In a Q&amp;A, HBS professor Lynn S. Paine examines how a board can hold a CEO accountable, oversee risk and plan succession when investors, employees and the US president all treat that CEO as indispensable. It is a sharp case study in key-person risk and governance under founder dominance, which applies well beyond Nvidia.</p>
+<p><strong>Harvard Business Review</strong> — <a href="https://hbr.org/2026/12/what-warren-buffett-taught-us-about-management">What Warren Buffett Taught Us About Management</a><br/>After Buffett&#x27;s death at 96 was announced on December 1, HBR&#x27;s editors gathered six archive pieces on his decentralized leadership, long-term capital allocation, and plain-English writing to shareholders. Together they make a compact primer on running an organization through trust, autonomy and clear communication rather than control.</p>]]></description>
+  </item>
+  <item>
     <title>AI &amp; Technology — December 6, 2026</title>
     <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-06-ai-and-technology</link>
     <pubDate>Sun, 06 Dec 2026 14:09:46 +0000</pubDate>
