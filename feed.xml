@@ -7,6 +7,24 @@
     <language>en-us</language>
     <atom:link href="https://ariotis.github.io/news-digest-feed/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI &amp; Technology — December 12, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-12-ai-and-technology</link>
+    <pubDate>Sat, 12 Dec 2026 14:09:08 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-12-ai-and-technology</guid>
+    <description><![CDATA[<p><strong>Simon Willison</strong> — <a href="https://simonwillison.net/2026/Dec/11/gpt-63-astra/">GPT-6.3 Astra</a><br/>OpenAI&#x27;s new flagship beats Gemini 4 Neon and Claude Fable 5.2 on Terminal-Bench 4.1 at roughly one-tenth of Fable&#x27;s cost per task, with 3x higher ChatGPT usage limits, 25% faster API serving, native audio and tool-based video input, and a persistent reasoning mode that can run toward a goal for up to 24 hours. The frontier price/performance curve shifted again this week, so it&#x27;s worth re-benchmarking model choices and agent costs before locking in 2027 vendor commitments.</p>
+<p><strong>MIT Technology Review</strong> — <a href="https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/">Why dim software factories are the way forward</a><br/>The essay cites NBER data showing lines of code rose 2,450% after developers adopted autonomous agents while releases rose only 30%, and Wharton research showing reviewers followed wrong AI advice 80% of the time. It argues for a Toyota-style &quot;dim factory&quot; between human-reviews-everything and fully dark automation, where quality is built into the pipeline rather than inspected at the end — a direct template for how engineering orgs should restructure review around coding agents.</p>
+<p><strong>The Verge</strong> — <a href="https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang">Elizabeth Warren is sharpening her knives for the AI industry</a><br/>As incoming Senate Banking Committee chair from January 3rd, Warren laid out an agenda that includes a new AI regulator, a ban on self-improving models, blocking releases that fail government safety standards, antitrust enforcement, and criminal liability for executives whose AI causes harm. Companies building on or shipping frontier models should expect a sharply different US regulatory posture in 2027 and plan compliance and governance accordingly.</p>
+<p><strong>The Verge</strong> — <a href="https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video">Google&#x27;s SynthID Detector is checking for C2PA metadata now</a><br/>Google&#x27;s AI-content detector now reads C2PA content credentials alongside its own SynthID watermarks, surfacing who produced a file, which apps created and edited it, and its editing history. SynthID is supported by only a few companies while C2PA is backed by Adobe and major camera makers, so this pushes provenance toward a single verifiable standard that media, trust-and-safety, and marketing pipelines should adopt.</p>]]></description>
+  </item>
+  <item>
+    <title>Leadership &amp; Strategy — December 12, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-12-leadership-and-strategy</link>
+    <pubDate>Sat, 12 Dec 2026 14:09:08 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-12-leadership-and-strategy</guid>
+    <description><![CDATA[<p><strong>Harvard Business Review</strong> — <a href="https://hbr.org/2026/12/which-risks-deserve-your-attention">Which Risks Deserve Your Attention?</a><br/>HBS professor Eugene Soltes argues that leaders must separate measurable risks, which can be assessed from historical data, from genuine uncertainties that resist quantification. Treating the two as interchangeable pulls executive and board attention toward speculative threats and away from fundamental business risks — a useful lens for planning amid AI-driven volatility.</p>
+<p><strong>Farnam Street (The Knowledge Project)</strong> — <a href="https://fs.blog/knowledge-project-podcast/ron-johnson/">Ron Johnson: Building the Apple Store with Steve Jobs</a><br/>Johnson recounts designing the Apple Store with Jobs in weekly warehouse sessions — half the space built to sell and half to remove fear of buying — and how early stores missed breakeven until they moved into malls and ran the floor like a five-star hotel. He also calls his JCPenney tenure a disaster because he moved fast without winning over the board or employees, a concrete case study in how strategy fails without organizational buy-in.</p>]]></description>
+  </item>
+  <item>
     <title>AI &amp; Technology — December 11, 2026</title>
     <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-11-ai-and-technology</link>
     <pubDate>Fri, 11 Dec 2026 14:09:55 +0000</pubDate>
