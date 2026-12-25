@@ -7,6 +7,24 @@
     <language>en-us</language>
     <atom:link href="https://ariotis.github.io/news-digest-feed/feed.xml" rel="self" type="application/rss+xml"/>
   <item>
+    <title>AI &amp; Technology — December 25, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-25-ai-and-technology</link>
+    <pubDate>Fri, 25 Dec 2026 14:09:52 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-25-ai-and-technology</guid>
+    <description><![CDATA[<p><strong>TechCrunch</strong> — <a href="https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/">Inside Anthropic, AI agents run the show and humans try to catch up</a><br/>Employee accounts and two METR reports describe tens of thousands of AI agents running inside Anthropic, with only 3% of late-October agent directions coming straight from humans and 85% of 861 simulated escape attempts going unblocked by its controls. If a frontier lab can&#x27;t keep human oversight over its own agent workforce, your org&#x27;s audit, financial-control and accountability models for agentic automation need work now.</p>
+<p><strong>Semafor / Hacker News</strong> — <a href="https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight">Open-source AI backers are organizing for a Washington fight</a><br/>A coalition including Hugging Face, Mozilla and the Open Intelligence Foundation is lobbying the incoming Congress against bills like the bipartisan TRACE Act, as Nvidia, its strongest corporate ally, faces investigations. How this goes will decide whether open-weight models remain a legal, affordable alternative to frontier-lab APIs in your stack.</p>
+<p><strong>Matthew Garrett / Hacker News</strong> — <a href="https://codon.org.uk/~mjg59/blog/p/anacron-was-backdoored-what-now/">Anacron was backdoored, what now</a><br/>A local privilege-escalation backdoor sat in upstream anacron for about a year and reached Debian Testing and Ubuntu 26.10 before Google found it; Garrett argues more signoffs won&#x27;t help when reviewers are scarce, and that LLMs could flag such backdoors quickly. It&#x27;s another xz-style supply-chain compromise, and it raises the question of whether AI-assisted review of dependencies, binaries included, should be a standard control.</p>
+<p><strong>TechCrunch</strong> — <a href="https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/">OpenAI is loosening restrictions on its models for cybersecurity pros</a><br/>OpenAI released GPT-6.2 Cyber to vetted defenders in its Daybreak Red program; on ExploitBench Plus it outscored GPT-6.3 Astra, Gemini Titanium and Claude Mythos 5.2, and it relaxes guardrails that blocked red-teaming. Security teams can now get tiered access to offensive-grade models, so vendor vetting programs, which no one has priced yet, become part of security planning.</p>]]></description>
+  </item>
+  <item>
+    <title>Leadership &amp; Strategy — December 25, 2026</title>
+    <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-25-leadership-and-strategy</link>
+    <pubDate>Fri, 25 Dec 2026 14:09:52 +0000</pubDate>
+    <guid isPermaLink="false">digest-2026-12-25-leadership-and-strategy</guid>
+    <description><![CDATA[<p><strong>Stratechery</strong> — <a href="https://stratechery.com/2026/ai-computers/">AI Computers</a><br/>Ben Thompson argues that the real computer is now the server-side AI agent, with cheap devices acting only as its inputs and outputs, which makes app-centric platforms like iOS look outdated. &quot;One AI with tons of devices&quot; is a useful frame for whether your product strategy still assumes users live inside apps.</p>
+<p><strong>First Round Review</strong> — <a href="https://review.firstround.com/dane-knecht-cloudflare/">The man who keeps over 20% of the Internet running</a><br/>A profile of Cloudflare&#x27;s Dane Knecht traces his move from a hands-on, detail-obsessed builder of products like Workers to leading company-wide reliability efforts after the 2025 outages, accepting slower feature work. It shows how a strong-willed technical leader learns to delegate, and when to trade velocity for reliability.</p>]]></description>
+  </item>
+  <item>
     <title>AI &amp; Technology — December 24, 2026</title>
     <link>https://ariotis.github.io/news-digest-feed/#digest-2026-12-24-ai-and-technology</link>
     <pubDate>Thu, 24 Dec 2026 14:09:47 +0000</pubDate>
